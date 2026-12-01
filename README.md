@@ -222,9 +222,6 @@ Specialization: Data Science
 
 This project is adapted from the Women Empowerment and Inclusion System (WEIS).
 
-Original source:
-https://github.com/ravindernainawat/Women-Empowerment
-
 The current repository documents local environment setup, database configuration, application testing and further development.
 
 The original README identifies the project as MIT licensed. The applicable license and copyright notice must be verified and retained.
