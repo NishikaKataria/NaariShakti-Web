@@ -1,0 +1,41 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Databases
+*.db
+*.sqlite3
+
+# GitHub Workflows (requires separate workflow-scoped token)
+.github/
+.venv/
+.venv-old/
+venv/
+node_modules/
+.env
+.env.local
+.env.production
+.env.*.local
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+.DS_Store
+dist/
